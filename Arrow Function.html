@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arrow Function</title>
+</head>
+<body>
+    <p>Let's add two numbers a,b which you will pick</p>
+    <button onclick="display()">Click me!</button>
+    <p id="a"></p>
+    <Script>
+        function display(){
+            var b = Prompt("First Number")
+            var c = Prompt("Second Number")
+
+            mult = (d,e) => d*e;
+            document.getElementById("a").innerHTML = mult(b,c)
+        }
+    </Script>
+</body>
+</html>

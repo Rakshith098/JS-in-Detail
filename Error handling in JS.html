@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Error handling in JS</title>
+</head>
+<body>
+    <h2>Error message using JS</h2>
+    <p>Lets use <b>Catch and try</b>.</p>
+    <p id="a"></p>
+    <p id="b"></p>
+    <script>
+        try{
+            addalert("Welcome Guest!")
+        }
+        catch(err){
+            document.getElementById("a").innerHTML=err.message
+        }//There is an error, so error display
+
+        try {
+            var addalert = ("Welcome Guest!")
+        }
+        catch (err) {
+            document.getElementById("b").innerHTML = err.message
+        }//No error, No display
+    </script>
+</body>
+</html>
